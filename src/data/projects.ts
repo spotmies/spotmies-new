@@ -30,6 +30,33 @@ export const PROJECT_DATA: Project[] = [
         ]
     },
     {
+        id: 29,
+        title: "Chamillion",
+        category: "Web App, AI/Sales",
+        description: "WhatsApp, email and AI calls in one workspace, run by Super Intelligence.",
+        image: "/case-studies/chamillion/chamillion.webp",
+        link: "https://www.chamillion.si/",
+        client: "Spotmies",
+        timeline: "Ongoing",
+        role: "Built in-house",
+        rating: 5,
+        priority: true,
+        introduction: "Chamillion is our own AI product for reaching leads on WhatsApp, email and calls from one workspace. Teams upload the sheet they already have, reach every lead by name on each channel, and answer every reply from one inbox, with Super Intelligence planning campaigns, drafting replies and placing AI calls in Indian languages.",
+        challenge: "Outreach usually means five tabs and a spreadsheet: a separate WhatsApp tool, a separate email sender, calling every lead by hand, and remembering who to chase. Messages go out one chat or email at a time, replies are scattered across inboxes, and personal numbers risk a ban or the spam folder.",
+        approach: "We designed and built Chamillion as one workspace on official channels: Meta's WhatsApp Business API and the team's own email domain. Sheets are imported exactly as teams keep them and tidied before anything goes out. Workflows set the rules once: if a lead replies, stop; if not, try the next channel. Super Intelligence reads the sheet and plans the campaign, writes WhatsApp and email replies for the team to check, and its AI calls follow up in Telugu, Hindi or English, saving the recording, transcript and summary on the lead. Nothing goes out without the team's approval, and anyone who opts out is never contacted again on any channel.",
+        result: "Teams go from a sheet of leads to booked meetings in one place, and can be live on every channel in an afternoon without a developer. Chamillion is live, with one-time credit packs and no subscription.",
+        testimonial: undefined,
+        gallery: [
+            "/case-studies/chamillion/chamillion.webp",
+            "/case-studies/chamillion/chamillion1.webp",
+            "/case-studies/chamillion/chamillion2.webp",
+            "/case-studies/chamillion/chamillion3.webp",
+            "/case-studies/chamillion/chamillion4.webp",
+            "/case-studies/chamillion/chamillion5.webp",
+            "/case-studies/chamillion/chamillion6.webp"
+        ]
+    },
+    {
         id: 24,
         title: "Reaidy.io",
         category: "Web App, AI/Recruitment",
