@@ -41,8 +41,9 @@ export default function PrivacyPolicy() {
                         <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 tracking-tight">
                             Privacy Policy
                         </h1>
+                        <p className="text-neutral-500 text-sm mb-6">Last updated: December 11, 2026</p>
                         <p className="text-neutral-400 leading-relaxed text-lg">
-                            Spotmies ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy outlines how we collect, use, disclose, and safeguard your personal information when you use our website or engage with our services. By accessing or using our website and services, you consent to the practices described in this Privacy Policy.
+                            Spotmies (“we,” “our,” or “us”) is committed to protecting your privacy. This Privacy Policy outlines how we collect, use, disclose, and safeguard your personal information when you use our website or engage with our services. It also applies to the software products operated by Spotmies, including the Chamillion CRM, SendON (WhatsApp messaging), Mail-pilot (email campaigns), and our AI voice calling service (together, our “Products”). By accessing or using our website, services, or Products, you consent to the practices described in this Privacy Policy.
                         </p>
                     </div>
 
@@ -52,7 +53,16 @@ export default function PrivacyPolicy() {
                             We may collect personal information, such as your name, email address, phone number, and postal address, when you voluntarily provide it to us through forms, emails, or other means.
                         </ListPoint>
                         <ListPoint title="2. Usage Information">
-                            We may collect non-personal information about how you interact with our website, including your IP address, browser type, operating system, referring URLs, and pages visited. We use this information for analytics and to improve our website's functionality.
+                            We may collect non-personal information about how you interact with our website, including your IP address, browser type, operating system, referring URLs, and pages visited. We use this information for analytics and to improve our website’s functionality.
+                        </ListPoint>
+                        <ListPoint title="3. Account and Workspace Information">
+                            When you sign up for one of our Products, we collect your name, email address, phone number, organization details, the team members you invite and their roles, and billing information such as your billing name, address, and tax details. Payment card and bank details are handled by our payment processor and are not stored by us.
+                        </ListPoint>
+                        <ListPoint title="4. Customer Data">
+                            Our Products let businesses (“Customers”) upload, import, or generate data about their own leads and contacts, such as names, phone numbers, email addresses, business details, notes, and spreadsheets. We process this data on behalf of, and according to the instructions of, the Customer who controls it.
+                        </ListPoint>
+                        <ListPoint title="5. Communications Data">
+                            When our Products are used to communicate, we process the content and metadata of those communications. This includes WhatsApp messages sent and received through SendON, emails sent and received through Mail-pilot, and voice calls placed through our AI voice calling service, including call recordings and transcripts. We also keep delivery and read status, replies, opt-out requests, and records of consent.
                         </ListPoint>
                     </Section>
 
@@ -70,17 +80,23 @@ export default function PrivacyPolicy() {
                         <ListPoint title="4. Legal Compliance">
                             To comply with applicable laws, regulations, or legal processes.
                         </ListPoint>
+                        <ListPoint title="5. Operating Our Products">
+                            To send messages, emails, and calls on a Customer’s instructions, sync conversations into the shared inbox, run automated workflows, check contacts against opt-out, Do Not Disturb (DND), and consent records before sending, and to bill usage.
+                        </ListPoint>
+                        <ListPoint title="6. AI Features">
+                            To provide AI-powered features such as suggested and automatic replies, lead research, and call transcription and summaries. These features use third-party AI model providers who process the data only to return results to us and are not permitted to use it to train their models.
+                        </ListPoint>
                     </Section>
 
                     <Section title="Information Sharing">
                         <p className="text-neutral-400 leading-relaxed">
-                            We do not sell, rent, or trade your personal information to third parties. However, we may share your information with trusted service providers who assist us in operating our website and delivering our services. These service providers are contractually obligated to protect your information. We may also disclose your information if required by law or in response to valid legal requests, such as a court order or government investigation.
+                            We do not sell, rent, or trade your personal information to third parties. However, we may share your information with trusted service providers who assist us in operating our website and delivering our services. These service providers are contractually obligated to protect your information. Depending on the features used, they include messaging platforms (such as Meta’s WhatsApp Business Platform), email delivery providers, telephony and voice providers, AI model providers, mapping and business-listing services (such as Google Maps), payment processors (such as Razorpay), and cloud hosting providers. Data moves between our own Products, for example between the Chamillion CRM and SendON or Mail-pilot, only when a Customer connects them. We may also disclose your information if required by law or in response to valid legal requests, such as a court order or government investigation.
                         </p>
                     </Section>
 
                     <Section title="Data Security">
                         <p className="text-neutral-400 leading-relaxed">
-                            We employ reasonable administrative, technical, and physical safeguards to protect your information from unauthorized access, disclosure, alteration, or destruction. However, no method of transmission over the internet or electronic storage is entirely secure, and we cannot guarantee absolute security.
+                            We employ reasonable administrative, technical, and physical safeguards to protect your information from unauthorized access, disclosure, alteration, or destruction. However, no method of transmission over the internet or electronic storage is entirely secure, and we cannot guarantee absolute security. Integration API keys are stored encrypted, and access within a workspace is limited by the roles and permissions the Customer sets. We retain personal information only for as long as the related account is active, or as long as needed to provide our services and meet our legal, tax, and accounting obligations.
                         </p>
                     </Section>
 
@@ -93,6 +109,12 @@ export default function PrivacyPolicy() {
                         </ListPoint>
                         <ListPoint title="3. Cookies">
                             You can manage your cookie preferences through your browser settings.
+                        </ListPoint>
+                        <ListPoint title="4. Messages and Calls">
+                            If you receive a WhatsApp message, email, or call sent through our Products, you can reply STOP, use the unsubscribe link, or ask not to be contacted. Your number or email address is then added to a suppression list, and further messages to it are blocked.
+                        </ListPoint>
+                        <ListPoint title="5. Contacts of Our Customers">
+                            If a business contacted you using our Products, that business controls your data. Please send requests to access, correct, or delete it to that business. If you contact us instead, we will forward your request and help them respond.
                         </ListPoint>
                     </Section>
 

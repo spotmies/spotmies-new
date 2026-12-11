@@ -34,8 +34,9 @@ export default function TermsAndConditions() {
                         <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 tracking-tight">
                             Terms & Conditions
                         </h1>
+                        <p className="text-neutral-500 text-sm mb-6">Last updated: December 11, 2026</p>
                         <p className="text-neutral-400 leading-relaxed text-lg">
-                            These Terms and Conditions (“Terms”) govern your access to and use of the Spotmies (“we,” “our,” or “us”) website and the services we provide. By accessing our website or engaging our services, you agree to be bound by these Terms. If you do not agree with any part of these Terms, please do not use our website or services.
+                            These Terms and Conditions (“Terms”) govern your access to and use of the Spotmies (“we,” “our,” or “us”) website and the services we provide, including the software products operated by Spotmies, such as the Chamillion CRM, SendON, Mail-pilot, and our AI voice calling service (together, our “Products”). By accessing our website or engaging our services, you agree to be bound by these Terms. If you do not agree with any part of these Terms, please do not use our website or services.
                         </p>
                     </div>
 
@@ -50,11 +51,20 @@ export default function TermsAndConditions() {
                         <ListPoint title="3. Accurate Information">
                             Provide accurate and complete information when submitting forms, booking consultations, or otherwise contacting us.
                         </ListPoint>
+                        <ListPoint title="4. Messaging and Calling Compliance">
+                            When you use our Products to send WhatsApp messages, emails, or calls, you are responsible for having the recipient’s consent and for following all applicable laws and platform rules. These include the WhatsApp Business and Commerce policies, TRAI regulations (including DLT registration and Do Not Disturb (DND) preferences), anti-spam laws, and permitted calling hours. Where the law requires it, you must tell recipients that a call is being recorded or handled by an AI agent. We may block or hold any send that fails our compliance checks, such as one to opted-out, suppressed, or DND-registered contacts.
+                        </ListPoint>
+                        <ListPoint title="5. Account Security">
+                            Keep your login credentials and API keys confidential. You are responsible for all activity in your workspace, including activity by the team members you invite and the integrations you connect.
+                        </ListPoint>
                     </Section>
 
                     <Section title="Our Services">
                         <p className="text-neutral-400 leading-relaxed">
                             Spotmies provides software development, design, and related technology services. The specific scope, deliverables, timelines, and fees for any engagement will be defined in a separate proposal, statement of work, or agreement between you and Spotmies. In the event of any conflict between these Terms and such an agreement, the terms of the signed agreement will prevail.
+                        </p>
+                        <p className="text-neutral-400 leading-relaxed mt-4">
+                            Spotmies also offers software-as-a-service Products. These include the Chamillion CRM for finding and managing leads and running outreach workflows, SendON for WhatsApp messaging, Mail-pilot for email campaigns, and an AI voice calling service. Some features, including automatic replies, lead research, and call transcription, rely on artificial intelligence. Output from these features may be inaccurate, and you should review it before relying on it.
                         </p>
                     </Section>
 
@@ -64,6 +74,9 @@ export default function TermsAndConditions() {
                         </ListPoint>
                         <ListPoint title="2. Invoicing">
                             Invoices are payable within the period specified in the agreement. We reserve the right to pause work on overdue accounts until payment is received.
+                        </ListPoint>
+                        <ListPoint title="3. Wallet and Usage Credits">
+                            Usage of our Products, such as messages, calls, and AI features, is charged against a prepaid wallet at the rates shown in your workspace. Wallet top-ups are processed by our payment partner (Razorpay). Wallet balances cannot be withdrawn or exchanged for cash. Charges for a send or call that fails on our side are refunded as wallet credit, not to your bank account or card.
                         </ListPoint>
                     </Section>
 
@@ -87,7 +100,7 @@ export default function TermsAndConditions() {
 
                     <Section title="Third-Party Links and Services">
                         <p className="text-neutral-400 leading-relaxed">
-                            Our website may contain links to third-party websites or services, such as scheduling tools, that are not owned or controlled by Spotmies. We are not responsible for the content, policies, or practices of any third-party websites or services, and your use of them is at your own risk.
+                            Our website may contain links to third-party websites or services, such as scheduling tools, that are not owned or controlled by Spotmies. We are not responsible for the content, policies, or practices of any third-party websites or services, and your use of them is at your own risk. Our Products also depend on third-party platforms, such as WhatsApp, email providers, telecom carriers, and AI model providers. We are not responsible if any of them suspends, restricts, or changes your number, account, or the service it provides to us.
                         </p>
                     </Section>
 
@@ -115,7 +128,7 @@ export default function TermsAndConditions() {
 
                     <Section title="Termination">
                         <p className="text-neutral-400 leading-relaxed">
-                            We may suspend or restrict your access to our website at any time, without notice, if we believe you have violated these Terms. Termination of service engagements is governed by the applicable agreement.
+                            We may suspend or restrict your access to our website at any time, without notice, if we believe you have violated these Terms. We may also suspend a Product workspace that is used to send spam, or to message or call people without their consent. Termination of service engagements is governed by the applicable agreement.
                         </p>
                     </Section>
 
