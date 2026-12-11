@@ -1,19 +1,12 @@
-"use client";
-
 import React from "react";
-import { motion } from "framer-motion";
-import { ArrowLeft } from "lucide-react";
-import { useRouter } from "next/navigation";
-import { cn } from "@/lib/utils";
+import type { Metadata } from "next";
 import BackButton from "@/components/ui/back-button";
 
+export const metadata: Metadata = {
+    title: "Privacy Policy | Spotmies",
+};
+
 export default function PrivacyPolicy() {
-    const router = useRouter();
-
-    const goBack = () => {
-        router.back();
-    };
-
     return (
         <div className="min-h-screen bg-[#050505] text-neutral-200 font-sans selection:bg-[#00d3f3]/30">
             {/* Ambient Background */}
@@ -30,12 +23,7 @@ export default function PrivacyPolicy() {
                 </div>
 
                 {/* Content Container */}
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.2, duration: 0.5 }}
-                    className="space-y-12"
-                >
+                <div className="space-y-12 animate-fade-up">
                     {/* Header */}
                     <div className="border-b border-white/10 pb-8">
                         <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 tracking-tight">
@@ -43,7 +31,7 @@ export default function PrivacyPolicy() {
                         </h1>
                         <p className="text-neutral-500 text-sm mb-6">Last updated: December 11, 2026</p>
                         <p className="text-neutral-400 leading-relaxed text-lg">
-                            Spotmies (“we,” “our,” or “us”) is committed to protecting your privacy. This Privacy Policy outlines how we collect, use, disclose, and safeguard your personal information when you use our website or engage with our services. It also applies to the software products operated by Spotmies, including the Chamillion CRM, SendON (WhatsApp messaging), Mail-pilot (email campaigns), and our AI voice calling service (together, our “Products”). By accessing or using our website, services, or Products, you consent to the practices described in this Privacy Policy.
+                            Spotmies (“we,” “our,” or “us”) is committed to protecting your privacy. This Privacy Policy outlines how we collect, use, disclose, and safeguard your personal information when you use our website or engage with our services. It also applies to the software products operated by Spotmies, including Chamillion, SendON (WhatsApp messaging), Mail-pilot (email campaigns), and our AI voice calling service (together, our “Products”). By accessing or using our website, services, or Products, you consent to the practices described in this Privacy Policy.
                         </p>
                     </div>
 
@@ -90,7 +78,7 @@ export default function PrivacyPolicy() {
 
                     <Section title="Information Sharing">
                         <p className="text-neutral-400 leading-relaxed">
-                            We do not sell, rent, or trade your personal information to third parties. However, we may share your information with trusted service providers who assist us in operating our website and delivering our services. These service providers are contractually obligated to protect your information. Depending on the features used, they include messaging platforms (such as Meta’s WhatsApp Business Platform), email delivery providers, telephony and voice providers, AI model providers, mapping and business-listing services (such as Google Maps), payment processors (such as Razorpay), and cloud hosting providers. Data moves between our own Products, for example between the Chamillion CRM and SendON or Mail-pilot, only when a Customer connects them. We may also disclose your information if required by law or in response to valid legal requests, such as a court order or government investigation.
+                            We do not sell, rent, or trade your personal information to third parties. However, we may share your information with trusted service providers who assist us in operating our website and delivering our services. These service providers are contractually obligated to protect your information. Depending on the features used, they include messaging platforms (such as Meta’s WhatsApp Business Platform), email delivery providers, telephony and voice providers, AI model providers, mapping and business-listing services (such as Google Maps), payment processors (such as Razorpay), and cloud hosting providers. Data moves between our own Products, for example between Chamillion and SendON or Mail-pilot, only when a Customer connects them. We may also disclose your information if required by law or in response to valid legal requests, such as a court order or government investigation.
                         </p>
                     </Section>
 
@@ -143,7 +131,7 @@ export default function PrivacyPolicy() {
                             By using our website and services, you agree to this Privacy Policy. If you do not agree with our practices, please do not use our website or services.
                         </p>
                     </Section>
-                </motion.div>
+                </div>
 
                 {/* Bottom Go Back Button */}
                 <div className="mt-20 pt-10 border-t border-white/10 flex justify-center">
