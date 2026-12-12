@@ -4,7 +4,7 @@ export const FOUNDERS = [
     {
         id: 5,
         name: "Michael Amero",
-        designation: "Director & Advisor",
+        designation: "Director & Shareholder",
         image: "/team/michael-amero.webp",
     },
     {
