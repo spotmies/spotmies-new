@@ -11,6 +11,16 @@ import {
 import Link from "next/link";
 import { Linkedin } from "lucide-react";
 
+// Founders without a LinkedIn profile render as a plain avatar instead of a dead link.
+const LinkOrSpan = ({ href, children }: { href?: string; children: React.ReactNode }) =>
+    href ? (
+        <Link href={href} target="_blank" rel="noopener noreferrer" className="block relative cursor-pointer group shrink-0">
+            {children}
+        </Link>
+    ) : (
+        <span className="block relative group shrink-0">{children}</span>
+    );
+
 export const AnimatedTooltip = ({
     items,
 }: {
@@ -41,10 +51,18 @@ export const AnimatedTooltip = ({
     };
 
     return (
-        <div className="flex flex-row items-center justify-center w-full"> {/* Container to manage flex */}
+        // On mobile the photos share the full row width: each is 1/(n - (n-1)*overlap) of it,
+        // overlapping its neighbour by a quarter, so the row always ends at the text's right edge.
+        <div
+            className="flex flex-row items-center justify-start w-full"
+            style={{
+                "--avatar": `calc(100% / ${items.length - (items.length - 1) * 0.25})`,
+                "--overlap": `calc(-0.25 * 100% / ${items.length - (items.length - 1) * 0.25})`,
+            } as React.CSSProperties}
+        >
             {items.map((item, idx) => (
                 <div
-                    className="group relative -mr-4 md:-mr-8 last:mr-0 transition-all duration-300 ease-in-out shrink-0" // Added shrink-0
+                    className="group relative w-[var(--avatar)] mr-[var(--overlap)] md:w-auto md:-mr-8 last:mr-0 transition-all duration-300 ease-in-out shrink-0"
                     style={{ zIndex: hoveredIndex === item.id ? 100 : items.length - idx }}
                     key={item.name}
                     onMouseEnter={() => setHoveredIndex(item.id)}
@@ -82,29 +100,24 @@ export const AnimatedTooltip = ({
                         )}
                     </AnimatePresence>
 
-                    <Link
-                        href={item.link || "#"}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="block relative cursor-pointer group shrink-0" // Added shrink-0
-                    >
+                    <LinkOrSpan href={item.link}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                             onMouseMove={handleMouseMove}
                             src={item.image}
                             alt={item.name}
                             // UPDATED: Added aspect-square and shrink-0 to guarantee circle
-                            className="relative !m-0 w-27 h-27 md:w-40 md:h-40 rounded-full border-[6px] border-[#050505] object-cover object-top !p-0 transition duration-500 group-hover:scale-105 group-hover:border-[#00eef9] shadow-[0_15px_35px_rgba(0,0,0,0.8)] shrink-0 aspect-square"
+                            className="relative !m-0 w-full h-auto md:w-32 md:h-32 rounded-full border-4 md:border-[6px] border-[#050505] object-cover object-top !p-0 transition duration-500 group-hover:scale-105 group-hover:border-[#00eef9] shadow-[0_15px_35px_rgba(0,0,0,0.8)] shrink-0 aspect-square"
                         />
 
                         {/* --- LINKEDIN ICON OVERLAY (ANIMATED) --- */}
-                        <div className="absolute bottom-1 right-1 md:bottom-2 md:right-2 p-2.5 rounded-full bg-[#00eef9] border border-white/20 shadow-lg z-20 
+                        {item.link && <div className="absolute bottom-1 right-1 md:bottom-2 md:right-2 p-2.5 rounded-full bg-[#00eef9] border border-white/20 shadow-lg z-20 
               opacity-0 scale-75 translate-y-2 
               group-hover:opacity-100 group-hover:scale-100 group-hover:translate-y-0 
               transition-all duration-300 ease-out">
                             <Linkedin className="w-5 h-5 text-black" />
-                        </div>
-                    </Link>
+                        </div>}
+                    </LinkOrSpan>
                 </div>
             ))}
         </div>

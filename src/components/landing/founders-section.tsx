@@ -25,11 +25,11 @@ const fadeUpVariant = {
 
 export function FoundersSection() {
     return (
-        <section id="founders" className="relative w-full bg-[#050505] py-24 px-6 md:px-6 overflow-visible">
+        <section id="founders" className="relative w-full bg-[#050505] py-16 md:py-24 px-6 md:px-6 overflow-visible">
             <AmbientBackground intensity="subtle" />
 
             <div className="relative z-10 max-w-[1320px] mx-auto">
-                <div className="flex flex-col lg:flex-row items-center justify-between gap-16 lg:gap-24">
+                <div className="flex flex-col lg:flex-row items-center justify-between gap-12 md:gap-16 lg:gap-24">
 
                     {/* Left Side: Visuals */}
                     <motion.div
@@ -39,7 +39,7 @@ export function FoundersSection() {
                         className="flex-1 min-w-[300px] flex flex-col w-full items-start lg:items-start"
                     >
                         {/* Image Stack */}
-                        <div className="w-full flex items-center justify-center lg:justify-start mb-12">
+                        <div className="w-full flex items-center justify-start pl-2 mb-8 md:mb-12">
                             <AnimatedTooltip items={FOUNDERS} />
                         </div>
 
