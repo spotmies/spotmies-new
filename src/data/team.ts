@@ -2,6 +2,12 @@ import { cdn } from "@/lib/cdn";
 
 export const FOUNDERS = [
     {
+        id: 5,
+        name: "Michael Amero",
+        designation: "Director & Advisor",
+        image: "/team/michael-amero.webp",
+    },
+    {
         id: 1,
         name: "Satish Kumar Saride",
         designation: "Co-Founder & CEO",
